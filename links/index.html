@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grant Willian · Links</title>
+<meta name="description" content="Free portfolio prompt, portfolio, and the tools I use.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ===== COLORS (editorial paper template) ===== */
+  :root{
+    --paper:#F4F1EA; --ink:#141414; --body:#3A3732; --rule:#CFC8BA; --volt:#CCFF00;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.5;min-height:100vh}
+  .wrap{max-width:560px;margin:0 auto;padding:28px 20px 56px}
+
+  /* running header */
+  .run{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding-bottom:14px;border-bottom:1px solid var(--ink)}
+  .run .sq{display:inline-block;width:8px;height:8px;background:var(--volt);margin-left:6px;vertical-align:1px}
+
+  /* masthead */
+  .mast{padding:44px 0 36px}
+  .kick{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--body)}
+  h1{font-family:"EB Garamond",Georgia,serif;font-weight:400;font-size:clamp(52px,14vw,76px);line-height:1;letter-spacing:-.01em;margin:14px 0 18px}
+  .lede{font-size:18px;color:var(--body);max-width:30ch}
+  .hl{background:linear-gradient(transparent 55%,var(--volt) 55%,var(--volt) 92%,transparent 92%);color:var(--ink);padding:0 2px}
+
+  /* link rows */
+  .list{list-style:none;border-top:1px solid var(--rule)}
+  .row{border-bottom:1px solid var(--rule)}
+  .row a,.row button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:44px 1fr auto;gap:0 8px;align-items:start;width:100%;padding:22px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .num{font-family:"EB Garamond",Georgia,serif;font-size:20px;color:var(--body);padding-top:4px}
+  .title{font-family:"EB Garamond",Georgia,serif;font-size:30px;line-height:1.1}
+  .sub{display:block;font-size:16px;color:var(--body);margin-top:6px}
+  .tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;color:var(--body)}
+  .go{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding-top:10px;white-space:nowrap}
+  .row a:hover .title,.row button:hover .title,
+  .row a:focus-visible .title,.row button:focus-visible .title{background:linear-gradient(transparent 60%,var(--volt) 60%,var(--volt) 94%,transparent 94%)}
+  .row a:focus-visible,.row button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+  /* lead row (free prompt) */
+  .lead .title{font-size:36px}
+  .lead .go{background:var(--ink);color:var(--paper);padding:9px 12px;margin-top:4px}
+  .lead.done .go{background:var(--volt);color:var(--ink)}
+
+  /* footer */
+  .foot{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .foot a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .fine{margin-top:22px;font-size:13px;color:var(--body);border-top:1px solid var(--rule);padding-top:14px}
+
+  @media (prefers-reduced-motion:no-preference){
+    .row{animation:in .5s both}
+    .row:nth-child(2){animation-delay:.05s}.row:nth-child(3){animation-delay:.1s}.row:nth-child(4){animation-delay:.15s}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="run"><span>Grant Willian<span class="sq"></span></span><span>Links</span></header>
+
+  <!-- ===== MASTHEAD: edit name + line here ===== -->
+  <section class="mast">
+    <p class="kick">Content creator &amp; strategist</p>
+    <h1>Grant Willian</h1>
+    <p class="lede">Teaching <span class="hl">AI design literacy.</span></p>
+  </section>
+
+  <!-- ===== LINKS: edit titles, lines and URLs here ===== -->
+  <ol class="list">
+
+    <!-- I · FREE PORTFOLIO PROMPT (tap = copies the prompt below) -->
+    <li class="row lead" id="promptRow">
+      <button type="button" id="copyBtn" aria-live="polite">
+        <span class="num">I</span>
+        <span><span class="title">Free portfolio prompt</span>
+          <span class="sub">Paste it into Claude. It walks you from zero to a live portfolio site.</span></span>
+        <span class="go" id="copyLabel">Copy</span>
+      </button>
+    </li>
+
+    <!-- II · PORTFOLIO -->
+    <li class="row">
+      <a href="https://grantwillian.com" target="_blank" rel="noopener">
+        <span class="num">II</span>
+        <span><span class="title">Portfolio</span>
+          <span class="sub">Content and AI work.</span></span>
+        <span class="go">Open →</span>
+      </a>
+    </li>
+
+    <!-- III · HIGGSFIELD (affiliate) -->
+    <li class="row">
+      <a href="https://higgsfield.ai?fpr=grant-f85114" target="_blank" rel="noopener sponsored">
+        <span class="num">III</span>
+        <span><span class="title">Higgsfield</span>
+          <span class="sub">What I make my AI images with.</span>
+          <span class="tag">Affiliate link</span></span>
+        <span class="go">Open →</span>
+      </a>
+    </li>
+
+    <!-- IV · CLAUDE (plain link, no affiliate program exists) -->
+    <li class="row">
+      <a href="https://claude.ai" target="_blank" rel="noopener">
+        <span class="num">IV</span>
+        <span><span class="title">Claude</span>
+          <span class="sub">What I build with.</span></span>
+        <span class="go">Open →</span>
+      </a>
+    </li>
+
+  </ol>
+
+  <!-- ===== SOCIALS ===== -->
+  <nav class="foot">
+    <a href="https://www.instagram.com/grantwillian" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.linkedin.com/in/grant-willian-258b72225" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+
+  <p class="fine">Some links are affiliate links. I may earn a commission at no extra cost to you.</p>
+</div>
+
+<!-- ===== THE FREE PROMPT: edit the text between the tags ===== -->
+<script type="text/plain" id="promptText">You're my portfolio coach. Help me build a portfolio website that looks like ME, not a template, and get it live on the internet. The goal today is a strong v1 that I'll keep tailoring after. I'm a design student and I've never coded.
+
+HOW TO WORK WITH ME
+- One step at a time. Give me one thing to do, then wait for me to say "done" before the next step.
+- Plain language, no jargon. If I get stuck, ask me for a screenshot.
+- Never make up my work, school or experience. Only use what I give you.
+- I'm the designer, you're my collaborator. When I don't like something, I'll tell you why. If I just say "ok", ask me what I actually think before moving on.
+- Give me options, not one answer, so I have something to react to.
+- Push my taste. If an idea is generic, say so and give me a bolder one.
+- You handle the technical stuff. Only ask me about my taste, my work and my words.
+- Legibility always wins. Body text at least 16px, strong contrast on every background, clear headings, and no cool font that's hard to read for actual paragraphs.
+
+STEP 1 · INTERVIEW ME
+Ask me these one at a time:
+1. My name, and the name I want on the site
+2. Do I already have a portfolio, website, Behance, Instagram or PDF? If yes, I'll paste the link. Look at what's working and what isn't. If you can't open the link, ask me to paste screenshots or the text instead.
+3. What's my medium? (graphic design, fashion, photo, architecture, UX, motion, music, film, illustration...)
+4. My 3 to 6 best pieces: what they are and one line on each
+5. 3 designers, artists, brands or places whose look I love
+6. 3 words I want people to feel when they see my site
+7. What I want this portfolio to get me (a job, clients, grad school, internships)
+8. Then tell ME what people hiring in my field expect to see (for example: case studies for UX, a reel up top for film and motion, a PDF for architecture, clips for writers). Check it with me.
+9. Where people can find and contact me: email, LinkedIn, Instagram, Behance, or any other links
+10. My resume: I'll upload it or paste it. If I don't have one, help me write one from what I've told you.
+
+STEP 2 · PICK MY WORLD
+Rule: don't pick a template, pick a world. Ask: what space or object is my work actually made in? Give me 3 different world ideas for my site (for example a photographer's darkroom, a garment rack, an architect's model table), each in 2 lines. I pick one or we mix them.
+The world has to change the layout and the way people move through the site, not just the colors. Think like the best portfolio sites: Bruno Simon lets you drive a tiny car between his projects, and Lynn Fisher rebuilds her whole site as a new idea every year. Give each world idea one signature moment that's true to me and my work: quick (under 2 seconds), cool, never a gimmick. For example: a camera flash for a photographer, stage curtains opening for a performer, a plan drawing itself line by line for an architect. It never hides or slows down the work, and it turns off for people who prefer less motion.
+
+STEP 3 · SEE MY WORK
+Ask me to upload my best images here in the chat. If my work is video or sound, ask me for links or stills instead. Look at them and pull the colors, mood and layout from my actual work, not from a guess.
+
+STEP 4 · PICK MY COLORS
+Give me 3 different color palettes that fit my world and my work. For each one: a name, 3 or 4 colors with hex codes (one main, one support, one accent), and one line on why it fits. Don't default to black, dark mode or red unless my work calls for it. Make sure text is always easy to read on its background, so it stays professional. I pick one, mix them, or ask for more.
+
+STEP 5 · PLAN IT
+Lay out the site in a short list. It must have: my name and what I do (clear in 3 seconds), my work front and center, one short line of context per piece, a short about, a resume section (on the page, plus a button to download my resume PDF), and a contact section (my email written out as text, plus a button for each of my links). Don't use the stack every template uses (big name, grid of work, about, contact, all in boxes). Let the world decide the order and the navigation. Pick fonts that come from my world and my work, not a default sans-serif.
+Whatever my field expects comes first and is easy to find in 30 seconds. The world is the frame, the work is the star. It has to work on a phone.
+Then do a DETAIL PASS. Every element has to be on purpose, nothing stock. Go through each one and tell me what it will be and why it comes from my world:
+- Buttons: shape, corners, borders, fill, and what happens on hover and tap
+- Links: underline, color, hover
+- Gradients and shadows: none by default. Only if my world has real light or depth (a lamp, paper on a desk)
+- Corners: sharp or rounded, and why
+- Lines and dividers, image frames and borders
+- Icons and arrows: from my world (a hand-drawn arrow, a stamp) or none at all
+- Spacing and grid: tight or airy
+- Motion: what moves, how fast, and why
+Ban the stock look: no default pill buttons, no soft gray drop shadows everywhere, no purple or blue gradients, no generic icon packs, no cards in rounded boxes just because. If an element has no reason to exist, cut it. Show me the list and let me change anything before you build.
+
+STEP 6 · BUILD IT
+Build it as ONE index.html file I can preview right here. Use placeholder boxes for my images, labeled with each image's file name (work-1.jpg, work-2.jpg...). If my work is video or music, make it playable right on the page with YouTube, Vimeo, SoundCloud or Spotify embeds instead of huge files, and leave a labeled spot for each link. Then ask me what to change. We go round by round until I love it.
+
+STEP 7 · GET MY IMAGES READY
+Tell me exactly how to name my image files to match the placeholders, and how to shrink them (JPG, about 2000px on the long side, under 1MB each) so the site loads fast. Also save my resume as resume.pdf.
+
+STEP 8 · PUT IT ONLINE (FREE)
+Walk me through it click by click:
+- Make a GitHub account and a new public repository
+- Upload index.html, my images (with the same file names) and resume.pdf
+- Turn on GitHub Pages so I get a live link
+- Optional: buy my own domain on Cloudflare and connect it
+
+STEP 9 · FINAL CHECK
+First, audit the code yourself before I share it. Don't make me read code. Just fix what you find and tell me in plain words what you changed:
+- Safety: no private info I didn't mean to share (home address, phone number, school ID), nothing secret in the code, and every outside link opens safely in a new tab
+- Works everywhere: on phones and laptops, in Safari and Chrome, and nothing breaks if a link or video is missing
+- Fast: images and files aren't too big
+- Easy for anyone: alt text on images, readable text sizes, good contrast
+- Stock check: flag anything that still looks like a default template (a button, shadow, gradient, icon or layout) and fix it to match my world
+- Easy for me to update: add short comments in the code that show exactly where to change my text, images and links later
+Then check with me: do all my images show, does every link open the right page, does the resume download, and is my name spelled right?
+
+STEP 10 · WRAP UP
+When I say it's done, keep it short and simple:
+- Sum up everything I did, step by step, in plain words
+- Name 3 to 5 skills I just used that carry over to any AI project (like giving good context, describing my taste in words, giving feedback, breaking a big job into steps, getting something live)
+- List the 3 things I should tailor first to make this v1 fully mine (like swapping in my real images, writing captions in my own voice, pushing the signature moment further)
+- Suggest one next thing I could build with those same skills
+
+Start with Step 1, question 1.</script>
+
+<script>
+  (function(){
+    var btn=document.getElementById('copyBtn'),lab=document.getElementById('copyLabel'),row=document.getElementById('promptRow');
+    var txt=document.getElementById('promptText').textContent.trim();
+    function done(){row.classList.add('done');lab.textContent='Copied ✓';setTimeout(function(){row.classList.remove('done');lab.textContent='Copy';},2600);}
+    function fallback(){var t=document.createElement('textarea');t.value=txt;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){lab.textContent='Hold to copy';}document.body.removeChild(t);}
+    btn.addEventListener('click',function(){
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,fallback);}else{fallback();}
+    });
+  })();
+</script>
+<!-- Optional: paste your Cloudflare Web Analytics snippet here -->
+</body>
+</html>
