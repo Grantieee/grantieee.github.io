@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grant Willian · Links</title>
-<meta name="description" content="Free portfolio prompt, portfolio, and the tools I use.">
+<meta name="description" content="The Ends, my portfolio, and the tools I use.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -45,7 +45,7 @@
   /* lead row (free prompt) */
   .lead .title{font-size:36px}
   .lead .go{background:var(--ink);color:var(--paper);padding:9px 12px;margin-top:4px}
-  .lead.done .go{background:var(--volt);color:var(--ink)}
+  #promptRow.done .go{background:var(--volt);color:var(--ink)}
 
   /* footer */
   .foot{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
@@ -68,20 +68,20 @@
   <section class="mast">
     <p class="kick">Content creator &amp; strategist</p>
     <h1>Grant Willian</h1>
-    <p class="lede">Teaching <span class="hl">AI design literacy.</span></p>
+    <p class="lede">Building <span class="hl">The Ends</span>, a game where you're the bad guy. Also open for content and AI work.</p>
   </section>
 
   <!-- ===== LINKS: edit titles, lines and URLs here ===== -->
   <ol class="list">
 
-    <!-- I · FREE PORTFOLIO PROMPT (tap = copies the prompt below) -->
-    <li class="row lead" id="promptRow">
-      <button type="button" id="copyBtn" aria-live="polite">
+    <!-- I · THE ENDS -->
+    <li class="row lead">
+      <a href="https://grantwillian.com/theends/" target="_blank" rel="noopener">
         <span class="num">I</span>
-        <span><span class="title">Free portfolio prompt</span>
-          <span class="sub">Paste it into Claude. It walks you from zero to a live portfolio site.</span></span>
-        <span class="go" id="copyLabel">Copy</span>
-      </button>
+        <span><span class="title">The Ends</span>
+          <span class="sub">The game I'm making. Be the bad guy.</span></span>
+        <span class="go">Open →</span>
+      </a>
     </li>
 
     <!-- II · PORTFOLIO -->
@@ -94,10 +94,20 @@
       </a>
     </li>
 
-    <!-- III · HIGGSFIELD (affiliate) -->
+    <!-- III · FREE PORTFOLIO PROMPT (tap = copies the prompt below) -->
+    <li class="row" id="promptRow">
+      <button type="button" id="copyBtn" aria-live="polite">
+        <span class="num">III</span>
+        <span><span class="title">Free portfolio prompt</span>
+          <span class="sub">Paste it into Claude. It walks you from zero to a live portfolio site.</span></span>
+        <span class="go" id="copyLabel">Copy</span>
+      </button>
+    </li>
+
+    <!-- IV · HIGGSFIELD (affiliate) -->
     <li class="row">
       <a href="https://higgsfield.ai?fpr=grant-f85114" target="_blank" rel="noopener sponsored">
-        <span class="num">III</span>
+        <span class="num">IV</span>
         <span><span class="title">Higgsfield</span>
           <span class="sub">What I make my AI images with.</span>
           <span class="tag">Affiliate link</span></span>
@@ -105,10 +115,10 @@
       </a>
     </li>
 
-    <!-- IV · CLAUDE (plain link, no affiliate program exists) -->
+    <!-- V · CLAUDE (plain link, no affiliate program exists) -->
     <li class="row">
       <a href="https://claude.ai" target="_blank" rel="noopener">
-        <span class="num">IV</span>
+        <span class="num">V</span>
         <span><span class="title">Claude</span>
           <span class="sub">What I build with.</span></span>
         <span class="go">Open →</span>
